@@ -134,4 +134,49 @@ body {
 
 }
 
-.card.features
+.card.viola {
+    background-color: rgb(87, 51, 248);
+    color: #ffffff;
+
+}
+
+.card.viola .subtitle,
+.card.viola .price,
+{
+color: #e5e5e5;
+}
+
+.card.viola .price b,
+.card.viola .price strong,
+{
+color: #ffffff;
+}
+
+.card.viola .badge {
+    color: #000000;
+
+}
+
+.card.viola .btn {
+    background-color: #ffffff;
+    color: rgb(87, 51, 248);
+}
+
+@media(min-widht: 768px) .card {
+    width: calc(50% - 12px);
+}
+
+.card:nth-child(3) {
+    width: 100%;
+}
+
+.card:nth-child(3) .features {
+    flex-direction: row;
+    flex-wrap: wrap;
+
+
+}
+
+card:nth-child(3) .features li {
+    width: calc(50% - 6px);
+}
