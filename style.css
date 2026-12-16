@@ -88,3 +88,50 @@ body {
     color: black;
 
 }
+
+.yearly-discount {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+    font-size: 13px;
+
+}
+
+.badge {
+    background-color: #e5e7eb;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+
+
+
+}
+
+.btn {
+    width: 100%;
+    background-color: rgb(87, 51, 248);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 24px;
+    cursor: pointer;
+
+
+
+}
+
+.features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 14px;
+
+}
+
+.card.features
