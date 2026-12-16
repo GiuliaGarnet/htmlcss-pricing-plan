@@ -140,21 +140,21 @@ body {
 
 }
 
+/* Rimosse le virgole extra prima di { : la virgola va solo TRA i selettori */
 .card.viola .subtitle,
-.card.viola .price,
-{
-color: #e5e5e5;
+
+.card.viola .price {
+    color: #e5e5e5;
 }
 
 .card.viola .price b,
-.card.viola .price strong,
-{
-color: #ffffff;
+
+.card.viola .price strong {
+    color: #ffffff;
 }
 
 .card.viola .badge {
     color: #000000;
-
 }
 
 .card.viola .btn {
@@ -162,21 +162,29 @@ color: #ffffff;
     color: rgb(87, 51, 248);
 }
 
-@media(min-widht: 768px) .card {
-    width: calc(50% - 12px);
-}
 
-.card:nth-child(3) {
-    width: 100%;
-}
+/* Media query Tablet: scritta "min-width" (non widht) e racchiusa tra { ... } */
+@media (min-width: 768px) {
 
-.card:nth-child(3) .features {
-    flex-direction: row;
-    flex-wrap: wrap;
+    /* 2 card per riga: 50% ciascuna meno metà del gap (24px / 2 = 12px) */
+    .card {
+        width: calc(50% - 12px);
+    }
 
 
-}
+    /* La 3ª card va a capo e occupa tutta la larghezza disponibile */
+    .card:nth-child(3) {
+        width: 100%;
+    }
 
-card:nth-child(3) .features li {
-    width: calc(50% - 6px);
-}
+        /* Quando la 3ª card è larga, la lista passa da colonna a riga con wrap */
+        .card:nth-child(3) .features {
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+
+        /* Punto davanti a .card! Ogni <li> prende metà riga (2 colonne) */
+        .card:nth-child(3) .features li {
+            width: calc(50% - 6px);
+        }
+    }
