@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: sans-serif;
+    color: rgb(0, 0, 0);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.pricing-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.pricing-header p {
+    color: #666666;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.billing {
+    display: flex;
+    gap: 16px;
+    margin-left: auto;
+
+}
+
+.pricing-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+
+}
+
+.card {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 32px 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+
+
+}
+
+.card h2 {
+    font-size: 22px;
+
+}
+
+.subtitle {
+    color: #666666;
+    font-size: 13px;
+    /* margin top da capire se va inserito*/
+
+
+}
+
+.price {
+    text-align: center;
+    margin: 12px;
+    font-size: 14px;
+    color: #666666;
+
+
+}
+
+.price b {
+    color: black;
+    font-size: 18px;
+
+}
+
+.price strong {
+    font-size: 40px;
+    color: black;
+
+}
